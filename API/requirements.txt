@@ -1,0 +1,3 @@
+fastapi              # Framework principal para crear la API web
+uvicorn[standard]    # Servidor ASGI para ejecutar y servir la aplicación FastAPI
+pydantic             # Librería para validación de datos y definición de modelos
