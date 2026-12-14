@@ -33,7 +33,7 @@ def get_lotr_warriors():
 # Endpoint GET en "/starwarsWarriors": se usa para obtener la lista de personajes de Star Wars
 @app.get("/starwarsWarriors")
 def get_starwars_warriors():
-    rows = ['Obiwan', 'el pelón del sable morado', 'Darth Vader', 'El de la colita de caballo', 'Yoda']
+    rows = ['Obiwan', 'el pelón del sable morado', 'Darth Vader', 'El de la colita de caballo', 'Joda']
     return rows
 
 # Endpoint GET en "/warriorsGOT": se usa para obtener la lista de personajes de Game of Thrones
